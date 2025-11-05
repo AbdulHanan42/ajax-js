@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJAX Form Practice</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+
+<body class="p-4">
+    <div class="container">
+        <h2 class="mb-4">Practice CRUD (JSONPlaceholder)</h2>
+
+        <form id="userForm">
+            <div class="mb-3">
+                <label for="userName" class="form-label">UserName</label>
+                <input type="text" class="form-control" id="userName" placeholder="Enter username">
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" placeholder="Enter password">
+            </div>
+
+            <button type="button" id="createBtn" class="btn btn-success me-2">POST (Create)</button>
+            <button type="button" id="getBtn" class="btn btn-primary me-2">GET (Read)</button>
+            <button type="button" id="updateBtn" class="btn btn-warning me-2">PUT (Update)</button>
+            <button type="button" id="patchBtn" class="btn btn-info me-2">PATCH (Partial Update)</button>
+            <button type="button" id="deleteBtn" class="btn btn-danger">DELETE</button>
+        </form>
+
+        <div class="mt-4">
+            <h4>Response:</h4>
+            <pre id="responseBox" class="bg-light p-3 rounded"></pre>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
